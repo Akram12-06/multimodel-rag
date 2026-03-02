@@ -1,0 +1,8 @@
+.venv
+.uv-cache
+chroma_db
+chroma_db_experiment
+media_assets
+.hf_home
+wikipedia_embeddings.json
+.env
